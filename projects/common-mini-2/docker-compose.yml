@@ -17,7 +17,7 @@ services:
       - "./pelias.json:/code/pelias.json"
     networks: [ "pelias_common_mini_2" ]
   api:
-    image: tiskel/pelias-api:v3.2.0
+    image: tiskel/pelias-api:v3.2.1
     container_name: common_mini_2_api
     user: "${DOCKER_USER}"
     restart: always
